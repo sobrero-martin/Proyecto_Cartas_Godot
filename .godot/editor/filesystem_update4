@@ -1,10 +1,10 @@
-res://src/login_screen.tscn
+res://src/game_root.tscn
 res://ui/themes/button_theme.tres
+res://src/login_screen.tscn
+res://src/main_ui.tscn
+res://src/main_menu.tscn
+res://src/game_board.tscn
 res://scripts/LoginScreen.cs
 res://scripts/MainUi.cs
 res://scripts/InvMenu.cs
 res://scripts/inventoryScript.cs
-res://src/game_root.tscn
-res://src/main_ui.tscn
-res://src/main_menu.tscn
-res://src/game_board.tscn

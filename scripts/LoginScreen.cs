@@ -62,7 +62,7 @@ public partial class LoginScreen : Control
 		{
 			if (currentAction == "login")
 			{
-				statusLabel.Text = $"✅ {responseText}";
+				statusLabel.Text = $"✅ Login succesful! User Id: {responseText}";
 				await ToSignal(GetTree().CreateTimer(3.0f), SceneTreeTimer.SignalName.Timeout);
 				GetViewport().GuiReleaseFocus();
 				GetParent().AddChild(GD.Load<PackedScene>("res://src/main_ui.tscn").Instantiate<Control>());

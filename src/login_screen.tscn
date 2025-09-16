@@ -83,13 +83,14 @@ text = "Register"
 
 [node name="statusLabel" type="Label" parent="."]
 layout_mode = 2
-offset_left = 332.0
-offset_top = 1435.61
-offset_right = 749.0
-offset_bottom = 1490.61
+offset_left = 5.0
+offset_top = 1436.0
+offset_right = 1076.0
+offset_bottom = 1491.0
 theme_override_font_sizes/font_size = 40
 text = "status"
 horizontal_alignment = 1
+vertical_alignment = 3
 
 [connection signal="pressed" from="VBoxContainer/MarginContainer/LoginButton" to="." method="LoginButtonPressed"]
 [connection signal="pressed" from="VBoxContainer/RegisterButton" to="." method="RegisterButtonPressed"]
